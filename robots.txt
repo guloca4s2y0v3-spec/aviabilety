@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guloca4s2y0v3-spec.github.io/aviabilety/sitemap.xml
